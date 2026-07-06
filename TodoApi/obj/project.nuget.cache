@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "bVKk7F/VIv5g0LBLv0YeRG4TdWDjA5ZG1qYF00ASaoCIZJYtsqXV4V0q4DIB7MZBGtUqHpq7OUmrzDAtDSERGg==",
+  "success": true,
+  "projectFilePath": "D:\\backup_이혜원\\개인\\TodoProject\\TodoApi\\TodoApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\client\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.11.1\\microsoft.visualstudio.azure.containers.tools.targets.1.11.1.nupkg.sha512"
+  ],
+  "logs": []
+}
